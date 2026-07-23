@@ -61,7 +61,7 @@ nav:
             - '[大二]25-地矿->电气工程及其自动化': change-major/electric/251214-1.md
             - '[大一]25-工程管理->电气工程及其自动化': change-major/electric/251209-1.md
             - '[大一]25-智能建造->电气工程及其自动化': change-major/electric/251208-1.md
-            - '[大一]24-给排水->智能电网信息工程': change-major/electric/250928-1.md
+            - '[大一]24-给排水->电气工程及其自动化': change-major/electric/250928-1.md
             - '[大一]23-生工->智能电网信息工程': change-major/electric/231218-1.md
             - '[大二]22-机械->电气工程及其自动化': change-major/electric/230809-1.md
             - '[大二]21-土木->电气工程及其自动化': change-major/electric/230316-1.md
@@ -100,7 +100,7 @@ nav:
         - 经管:
             - '[大一]25-国际经济与贸易->会计学': change-major/economy/260103-1.md
             - '[大一]25-土木->信息管理': change-major/economy/251208-1.md
-            - '[大一]23-经济学->会计学': change-major/economy/231203-1.md
+            # - '[大一]23-经济学->会计学': change-major/economy/231203-1.md
             - '[大一]23-工业设计->会计学': change-major/economy/231205-1.md
             - '[大一]22-外国语->数理金融实验班': change-major/economy/230316-1.md
             - '[大一]21-机械->数理金融实验班':  change-major/economy/230316-2.md
@@ -150,6 +150,7 @@ nav:
             - '[考研] 2024-计算机与大数据学院': postgraduate/fzu/240629-1.md
         - 复旦大学:
             - "[考研] 2023-工程与应用技术研究院": postgraduate/fdu/231202-1.md
+            - "[考研] 2026-计算与智能创新学院": postgraduate/fdu/260628-1.md
         - 厦门大学:
             - '[考研] 2023-信息学院': postgraduate/xmu/231230-1.md
             - '[保研] 2024-信息学院': postgraduate/xmu/231218-1.md
@@ -170,6 +171,8 @@ nav:
         - 北京大学:
             - '[考研] 2024-软件与微电子学院': postgraduate/pku/240627-1.md
             - '[考研] 2025-软件与微电子学院': postgraduate/pku/250702-1.md
+        - 中科大:
+            - '[考研] 2026-软件工程学院': postgraduate/ustc/260402-1.md
 theme:
     logo: 'assets/logo.svg'
     icon:
