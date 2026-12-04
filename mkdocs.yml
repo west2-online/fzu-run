@@ -9,6 +9,8 @@ nav:
     - 转专业:
         - change-major/README.md
         - 计算机:
+            - '[大一]26-数学->数智实验班': change-major/cs/260912-1.md
+            - '[大一]26-建筑学->数智实验班': change-major/cs/260909-1.md
             - '[大二]25-化工->软件工程': change-major/cs/260103-1.md
             - '[大一]25-土木->计算机类': change-major/cs/251221-1.md
             - '[大一]25-材料->计算机类': change-major/cs/251210-1.md
@@ -54,6 +56,7 @@ nav:
             - '[大一]23-土木->数学类': change-major/math/231208-1.md
             - '[大一]21-土木->数学类': change-major/math/230316-1.md
         - 电气:
+            - '[大一]25-生物医学工程->自动化': change-major/electric/260820-1.md
             - '[大一]25-土木->电气工程及其自动化': change-major/electric/251221-2.md
             - '[大一]25-化工->智能电网信息工程': change-major/electric/251221-1.md
             - '[大一]25-信息管理与信息系统->电气工程及其自动化': change-major/electric/251214-3.md
