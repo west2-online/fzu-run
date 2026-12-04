@@ -9,6 +9,7 @@ nav:
     - 转专业:
         - change-major/README.md
         - 计算机:
+            - '[大一]26-信管->计算机类': change-major/cs/261204-1.md
             - '[大一]26-数学->数智实验班': change-major/cs/260912-1.md
             - '[大一]26-建筑学->数智实验班': change-major/cs/260909-1.md
             - '[大二]25-化工->软件工程': change-major/cs/260103-1.md
@@ -134,6 +135,8 @@ nav:
                 - 2022经管学院转专业英语考试B卷题目: change-major/source/2022-economy-english-B-write-exam.md
                 - 2022经管学院转专业高等数学考试B卷题目: change-major/source/2022-economy-math-B-write-exam.md
             - 计算机:
+                - 2026计算机大二机试题目: change-major/source/2026-cs-on-computer-exam.md
+                - 2026计算机大一机试题目: change-major/source/2026-cs-freshman-on-computer-exam.md
                 - 2025计算机大二机试题目: change-major/source/2025-cs-on-computer-exam.md
                 - 2025计算机大一机试加赛题目: change-major/source/2025-cs-freshman-extra-on-computer-exam.md
                 - 2025计算机大一机试题目: change-major/source/2025-cs-freshman-on-computer-exam.md
