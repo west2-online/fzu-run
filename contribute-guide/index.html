@@ -1099,7 +1099,7 @@
   <span class="md-ellipsis">
     
   
-    [大二]24-环境工程-&gt;计算机类
+    [大二]25-环境工程-&gt;计算机类
   
 
     
@@ -1155,7 +1155,7 @@
   <span class="md-ellipsis">
     
   
-    [大二]24-物流工程-&gt;计算机类
+    [大二]25-物流工程-&gt;计算机类
   
 
     
@@ -1183,7 +1183,7 @@
   <span class="md-ellipsis">
     
   
-    [大二]24-数媒-&gt;计算机类
+    [大二]25-数媒-&gt;计算机类
   
 
     
@@ -1995,7 +1995,7 @@
   <span class="md-ellipsis">
     
   
-    [大二]21-生工-&gt;计算机类
+    [大二]20-生工-&gt;计算机类
   
 
     
@@ -2483,7 +2483,7 @@
   <span class="md-ellipsis">
     
   
-    [大二]25-地矿-&gt;电气工程及其自动化
+    [大二]25-地矿-&gt;自动化
   
 
     
@@ -2919,7 +2919,7 @@
   <span class="md-ellipsis">
     
   
-    [大二]24-工程管理-&gt;集成电路设计与集成系统
+    [大二]25-工程管理-&gt;集成电路设计与集成系统
   
 
     
@@ -3031,7 +3031,7 @@
   <span class="md-ellipsis">
     
   
-    [大一]24-物流工程-微电子科学与工程
+    [大一]24-物流工程-&gt;微电子科学与工程
   
 
     
@@ -3059,7 +3059,7 @@
   <span class="md-ellipsis">
     
   
-    [大一]24-数学类-电子科学与技术
+    [大一]24-数学类-&gt;电子科学与技术
   
 
     
@@ -3255,7 +3255,7 @@
   <span class="md-ellipsis">
     
   
-    [大二]22-物流工程-&gt;电信息科学与工程
+    [大二]23-物流工程-&gt;光电信息科学与工程
   
 
     
@@ -3283,7 +3283,7 @@
   <span class="md-ellipsis">
     
   
-    [大一]23-过程装备与控制工程-&gt;集成电路设计与集成系统 
+    [大一]23-过程装备与控制工程-&gt;集成电路设计与集成系统
   
 
     
@@ -6900,10 +6900,11 @@
 编号按照同一日内的文章上传顺序依次顺延
 </code></pre>
 <p>放置好 markdown 文件后，你需要修改 <code>mkdocs.yml</code> 来让别人可以看到你的文章</p>
-<p>在 <code>nav &gt; 转专业 &gt; {转入学科}</code> 下添加你的文章
-名字遵循以下规则：
-<code>[{年级}]{转专业年份}-{原专业}-&gt;{现专业}</code>
-同样的，如果你没有找到对应学科，也可以自行增加</p>
+<p>在 <code>nav &gt; 转专业 &gt; {转入学科}</code> 下添加你的文章，<strong>最新文章请放在对应学科列表的最上方</strong>（按时间倒序排列）。</p>
+<p>名字遵循以下规则：
+<code>[{年级}]{转专业年份}-{原专业}-&gt;{现专业}</code><br>
+其中 <code>{转专业年份}</code> 为参加转专业考试的年份（取低两位），而非原入学年级。例如：25 级同学于 2026 年大二转专业，应写作 <code>[大二]26-{原专业}-&gt;{现专业}</code>。</p>
+<p>同样的，如果你没有找到对应学科，也可以自行增加</p>
 <p>注意，请不要在两个不同分支上分开进行文章的添加和<code>mkdocs.yml</code>的修改，再为每个分支创建两个 pr，如果你不知道这句话在说什么，请考虑询问 AI 以了解 git 基础知识<br>
 我们推荐的流程是：创建本仓库 fork -&gt; 从自己 fork 的仓库的 main 创建一个新的临时分支进行提交 -&gt; 使用这个临时分支创建 pr -&gt; 等待 pr 通过后该临时分支即可删除 -&gt; 自己 fork 的仓库的 main 分支拉取原仓库的最新更改</p>
 <p><strong>注意：请不要使用一级标题（#），第一级标题从二级标题（##）开始</strong></p>
@@ -6914,7 +6915,7 @@
 <p>与转专业文章大体相同</p>
 <p>markdown 文件放置在 <code>/docs/postgraduate/{学校}</code> 下</p>
 <p><code>.md</code> 文件命名规范与转专业文章相同</p>
-<p>在 <code>nav &gt; 研究生 &gt; {学校}</code> 下添加你的文章</p>
+<p>在 <code>nav &gt; 研究生 &gt; {学校}</code> 下添加你的文章，<strong>最新文章请放在对应学校列表的最上方</strong></p>
 <p>名字遵循以下规则：
 <code>[考研/保研] {年级}-{学院/专业方向}</code></p>
 <h2 id="_8">添加图片</h2>
@@ -6959,7 +6960,7 @@ pip install mkdocs-git-revision-date-localized-plugin
     <span class="md-icon" title="最后更新">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2025年12月21日 17:35:08 UTC">2025年12月21日</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="2026年12月6日 18:55:13 UTC">2026年12月6日</span>
   </span>
 
     
