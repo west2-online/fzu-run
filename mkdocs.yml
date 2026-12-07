@@ -9,6 +9,7 @@ nav:
     - 转专业:
         - change-major/README.md
         - 计算机:
+            - '[大一]26-数学->计算机类': change-major/cs/261207-1.md
             - '[大一]26-物流管理->计算机科学与技术': change-major/cs/261206-2.md
             - '[大二]26-工程管理->计算机类': change-major/cs/261206-1.md
             - '[大二]26-数学->计算机类': change-major/cs/261205-1.md
