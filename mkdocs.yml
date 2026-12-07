@@ -61,6 +61,8 @@ nav:
             - '[大一]23-土木->数学类': change-major/math/231208-1.md
             - '[大一]21-土木->数学类': change-major/math/230316-1.md
         - 电气:
+            - '[大一]26-计算机科学与技术->电气工程及其自动化': change-major/electric/261207-2.md
+            - '[大一]26-安全工程->自动化': change-major/electric/261207-1.md
             - '[大一]25-生物医学工程->自动化': change-major/electric/260820-1.md
             - '[大一]25-土木->电气工程及其自动化': change-major/electric/251221-2.md
             - '[大一]25-化工->智能电网信息工程': change-major/electric/251221-1.md
