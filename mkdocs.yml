@@ -9,6 +9,7 @@ nav:
     - 转专业:
         - change-major/README.md
         - 计算机:
+            - '[大二]26-建筑学->计算机类': change-major/cs/261210-1.md
             - '[大一]26-物流管理->计算机科学与技术': change-major/cs/261206-2.md
             - '[大二]26-工程管理->计算机类': change-major/cs/261206-1.md
             - '[大二]26-数学->计算机类': change-major/cs/261205-1.md
@@ -76,6 +77,7 @@ nav:
             - '[大一]21-环安->电气工程及其自动化': change-major/electric/230316-2.md
             - '[大一]21-化学->电气工程及其自动化': change-major/electric/230316-3.md
         - 物信:
+            - '[大一]26-市场营销->光电信息科学与工程': change-major/physics/261210-3.md
             - '[大一]25-土木->电子信息类': change-major/physics/251221-1.md
             - '[大一]25-生物医学工程->电子信息类': change-major/physics/251214-1.md
             - '[大一]25-油气储运工程->微电子科学与工程': change-major/physics/251209-4.md
@@ -116,6 +118,7 @@ nav:
         - 化学:
             - '[大一]22-建筑->嘉锡化学拔尖班':  change-major/chemistry/230316-1.md
         - 汉语言文学:
+            - '[大一]26-公共事业管理->汉语言文学': change-major/chinese-literature/261210-2.md
             - '[大一]25-社会学->汉语言文学': change-major/chinese-literature/251221-1.md
             - '[大一]25-英语->汉语言文学': change-major/chinese-literature/251209-1.md
             - '[大一]23-物流管理->汉语言文学': change-major/chinese-literature/240102-1.md
