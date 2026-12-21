@@ -22,7 +22,7 @@
 
 3. ![](https://s3.bmp.ovh/2026/12/04/kNMK6ss3.jpg)
 
-4. ![](https://s3.bmp.ovh/2026/12/04/ELSYzw9v.jpg)
+4. ![](https://s3.bmp.ovh/2026/12/07/NMdsU3ic.jpg)
 
 5. ![](https://i.postimg.cc/fLqbQnf6/E93C93D57B02B631C0C7FD999EBBCD44.jpg)
 
@@ -34,32 +34,28 @@
 
     ![](https://i.postimg.cc/tJ14XSr5/F7DAFCCA7A362356F02884FCCDB0A8A7.png)
 
-8. ![](https://s3.bmp.ovh/2026/12/04/CeLLub6L.jpg)
+8. ![](https://s3.bmp.ovh/2026/12/04/Wfnb2SCM.jpg)
 
-9. ![](https://s3.bmp.ovh/2026/12/04/Wfnb2SCM.jpg)
+9. ![](https://i.postimg.cc/fyMVDjGC/0F5C1F569F8B4C770EDF4BBD0975FDBD.jpg)
 
-10. ![](https://i.postimg.cc/fyMVDjGC/0F5C1F569F8B4C770EDF4BBD0975FDBD.jpg)
-
-11. ![](https://i.postimg.cc/LsXKKqQN/69F23100D37A054F13988FD421413A61.jpg)
+10. ![](https://i.postimg.cc/LsXKKqQN/69F23100D37A054F13988FD421413A61.jpg)
 
     ![](https://i.postimg.cc/s2XddBHK/90F6E202B777B85B0AA385E7F9BC8D02.jpg)
 
-12. ![](https://i.postimg.cc/Gm4JWdJC/0497CF6E29725244A2F70E9E61D49B55.jpg)
+11. ![](https://i.postimg.cc/Gm4JWdJC/0497CF6E29725244A2F70E9E61D49B55.jpg)
 
-13. ![](https://i.postimg.cc/9fV0GBMM/606043A8E8BD629B40CD2C07A5668C01.jpg)
+12. ![](https://i.postimg.cc/9fV0GBMM/606043A8E8BD629B40CD2C07A5668C01.jpg)
 
-14. ![](https://i.postimg.cc/fbKL50td/6616F2CD23BACCF3D52F661D2E5710F3.jpg)
+13. ![](https://i.postimg.cc/fbKL50td/6616F2CD23BACCF3D52F661D2E5710F3.jpg)
 
-15. 纵坐标是全程平均速度，无外力斜面全程不动
+14. 纵坐标是全程平均速度，无外力斜面全程不动
 
     ![](https://i.postimg.cc/yNPdnSg6/68475C920D7584340CEDDE5708D4A5FA.jpg)
 
-16. ![](https://i.postimg.cc/zf5vnkB3/7875E6147A208778F6044E38A5BD6190.jpg)
+15. ![](https://i.postimg.cc/zf5vnkB3/7875E6147A208778F6044E38A5BD6190.jpg)
 
-17. ![](https://i.postimg.cc/TwNPvMJ4/C4211F8FEF3A70B07EEA5F22BA687E68.jpg)
+16. ![](https://i.postimg.cc/TwNPvMJ4/C4211F8FEF3A70B07EEA5F22BA687E68.jpg)
 
-18. ![](https://i.postimg.cc/76ZLRYSk/C4A553D4021E7746043730518F3B9167.jpg)
+17. ![](https://i.postimg.cc/nzSLfb18/E528371428FF3B405EF54B88F659F555.jpg)
 
-19. ![](https://i.postimg.cc/nzSLfb18/E528371428FF3B405EF54B88F659F555.jpg)
-
-20. ![](https://i.postimg.cc/ydpNC4TR/ED52DBCF11CCACCC3F982581D05985F9.jpg)
+18. ![](https://i.postimg.cc/ydpNC4TR/ED52DBCF11CCACCC3F982581D05985F9.jpg)
